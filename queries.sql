@@ -34,8 +34,8 @@ SELECT
 FROM events AS e
 WHERE e.category = 'tech'
   AND e.available_seats >= 1
-  AND e.event_date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
-ORDER BY e.event_date ASC, e.id ASC;
+  AND e.date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
+ORDER BY e.date ASC, e.id ASC;
 
 
 -- Query 4 · Ticket sales and revenue
@@ -51,7 +51,6 @@ WHERE b.status = 'confirmed'
 GROUP BY e.id, e.title
 HAVING COUNT(b.id) > 2
 ORDER BY revenue DESC, e.id ASC;
-
 
 
 
