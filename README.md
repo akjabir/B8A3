@@ -1,4 +1,4 @@
-# EventHive Event Booking System
+# EventHive Event Booking System 
 
 ## Project Overview
 EventHive is a PostgreSQL database project for an event booking platform.  
